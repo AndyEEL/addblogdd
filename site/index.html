@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>내 개인 블로그</title>
+    <meta
+      name="description"
+      content="작은 실험과 배운 것들을 정리하는 나만의 개인 블로그."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <div class="logo">
+          <span class="logo-mark">◎</span>
+          <span>나의 기록실</span>
+        </div>
+        <nav class="site-nav" aria-label="주요 메뉴">
+          <a href="#home">홈</a>
+          <a href="#blog">블로그</a>
+          <a href="#about">소개</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">개인 블로그</p>
+            <h1 class="reveal">작은 실험과 운영의 기록을 담아두는 공간</h1>
+            <p class="lead reveal delay-1">
+              매주 한 번, 실험한 것과 배운 것을 짧고 명확하게 기록합니다. 성공뿐 아니라
+              실패도 그대로 남기는 아카이브를 만들고 있어요.
+            </p>
+            <div class="hero-actions reveal delay-2">
+              <a class="btn primary" href="#blog">최신 글 보기</a>
+              <a class="btn ghost" href="#about">소개 읽기</a>
+            </div>
+            <div class="hero-stats reveal delay-3">
+              <div>
+                <strong>38</strong>
+                <span>주간 기록</span>
+              </div>
+              <div>
+                <strong>12</strong>
+                <span>실험 노트</span>
+              </div>
+              <div>
+                <strong>4</strong>
+                <span>연재 시리즈</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card reveal delay-2">
+            <div class="hero-card-header">
+              <span>이번 주 요약</span>
+              <span class="date">2026.03.31</span>
+            </div>
+            <h3>익명 브랜딩 실험 3주차</h3>
+            <p>
+              콘텐츠 구조를 표준화하니 제작 속도가 2배 빨라졌습니다. 하지만
+              후킹이 약해져서 첫 장 클릭률은 감소했습니다.
+            </p>
+            <ul class="mini-list">
+              <li>성과: 제작 시간 54% 감소</li>
+              <li>리스크: 인상적인 첫 문장 부족</li>
+              <li>다음 주: 헤드라인 3안 A/B 테스트</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="blog" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">최근 글</p>
+              <h2 class="reveal">이번 달에 남긴 기록</h2>
+            </div>
+          </div>
+
+          <div class="card-grid">
+            <article class="card reveal">
+              <div class="card-meta">
+                <span>2026.03.29</span>
+                <span>운영 노트</span>
+              </div>
+              <h3>콘텐츠 템플릿을 만들 때 꼭 지켜야 할 3가지</h3>
+              <p>
+                반복 작업을 줄이면서도 퀄리티를 유지하는 템플릿 구조를 정리했습니다.
+                실제 적용 사례와 체크리스트를 공유합니다.
+              </p>
+              <a class="text-link" href="#">계속 읽기</a>
+            </article>
+            <article class="card reveal delay-1">
+              <div class="card-meta">
+                <span>2026.03.24</span>
+                <span>실험</span>
+              </div>
+              <h3>익명 계정에서도 신뢰를 쌓는 카피 문장 실험</h3>
+              <p>
+                CTA 문장을 두 가지 방식으로 바꿔보며 저장률 변화를 추적했습니다.
+                메시지 톤이 줄 수 있는 효과를 기록합니다.
+              </p>
+              <a class="text-link" href="#">계속 읽기</a>
+            </article>
+            <article class="card reveal delay-2">
+              <div class="card-meta">
+                <span>2026.03.19</span>
+                <span>리뷰</span>
+              </div>
+              <h3>콘텐츠 제작 툴 5종 비교: 어떤 도구가 실제로 시간을 아낄까</h3>
+              <p>
+                캡션 작성부터 디자인까지, 실제 제작 흐름을 기준으로 도구를 비교했습니다.
+                비용 대비 효율을 정리했습니다.
+              </p>
+              <a class="text-link" href="#">계속 읽기</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div class="about-card reveal">
+            <p class="eyebrow">소개</p>
+            <h2>익명으로 운영하는 개인 기록실</h2>
+            <p>
+              이 블로그는 개인적인 실험을 기록하고, 실제 운영 경험을 축적하기 위한
+              공간입니다. 실험 기록을 통해 무엇이 작동하고 무엇이 실패하는지 솔직하게
+              공유합니다.
+            </p>
+            <div class="about-meta">
+              <div>
+                <strong>3년차 운영자</strong>
+                <span>콘텐츠 운영 경험</span>
+              </div>
+              <div>
+                <strong>주 1회 업데이트</strong>
+                <span>루틴 기반 기록</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-note reveal delay-1">
+            <h3>운영 원칙</h3>
+            <ul class="check-list">
+              <li>실제 운영에서 얻은 결과만 기록한다.</li>
+              <li>수치와 사실을 우선으로 둔다.</li>
+              <li>실험 실패도 숨기지 않는다.</li>
+              <li>익명성을 유지한다.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>나의 기록실</h3>
+          <p class="muted">익명 운영, 실험 기반 기록</p>
+        </div>
+        <div class="footer-links">
+          <a href="#blog">블로그</a>
+          <a href="#about">소개</a>
+        </div>
+        <div class="footer-links">
+          <a href="#">연락처</a>
+          <a href="#">RSS</a>
+        </div>
+      </div>
+      <p class="tiny">© 2026 나의 기록실. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
